@@ -1,0 +1,23 @@
+{
+    "app_limits": {
+        "notepad.exe": 10
+    },
+    "warning_times": {
+        "notepad.exe": 8
+    },
+    "total_usage": {
+        "python.exe": 256.16193532943726,
+        "brave.exe": 8.57052230834961,
+        "snippingtool.exe": 9.096746921539307,
+        "notepad.exe": 36.035093545913696,
+        "explorer.exe": 58.98620319366455,
+        "winword.exe": 27.693098783493042,
+        "shellhost.exe": 1.093306541442871,
+        "shellexperiencehost.exe": 3.1892054080963135,
+        "searchhost.exe": 7.309170246124268,
+        "code.exe": 11.3450448513031,
+        "whatsapp.root.exe": 53.142738342285156,
+        "clipchamp.exe": 145.9704008102417,
+        "applicationframehost.exe": 9.084048748016357
+    }
+}

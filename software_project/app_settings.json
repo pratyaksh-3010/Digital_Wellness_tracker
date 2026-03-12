@@ -1,0 +1,7 @@
+{
+    "dark_mode": false,
+    "voice_alerts": true,
+    "auto_shutdown": true,
+    "tray_notifications": true,
+    "minimize_to_tray": true
+}
